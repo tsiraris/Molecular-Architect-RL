@@ -1,0 +1,558 @@
+{
+  "n_paired": 40,
+  "native_median_rmsd": 8.092,
+  "shuffled_median_rmsd": 20.829,
+  "mean_delta": 8.903,
+  "median_delta": 7.637,
+  "ci95": [
+    5.353,
+    12.373
+  ],
+  "p_delta_le_0": 0.0,
+  "frac_shuffle_worse": 0.85,
+  "verdict": "SEQUENCE-DEPENDENT",
+  "per_complex": [
+    {
+      "pdb_id": "1CA6",
+      "kind": "dna",
+      "duplex": false,
+      "prot_len": 66,
+      "nuc_len": [
+        8
+      ],
+      "native_rmsd": 16.683,
+      "shuffled_rmsd": 10.896,
+      "native_prot_fit": 0.517,
+      "shuffled_prot_fit": 0.623
+    },
+    {
+      "pdb_id": "2F8K",
+      "kind": "rna",
+      "duplex": false,
+      "prot_len": 88,
+      "nuc_len": [
+        16
+      ],
+      "native_rmsd": 22.102,
+      "shuffled_rmsd": 34.9,
+      "native_prot_fit": 14.74,
+      "shuffled_prot_fit": 12.953
+    },
+    {
+      "pdb_id": "2DEM",
+      "kind": "dna",
+      "duplex": true,
+      "prot_len": 219,
+      "nuc_len": [
+        15,
+        14
+      ],
+      "native_rmsd": 14.955,
+      "shuffled_rmsd": 16.191,
+      "native_prot_fit": 9.51,
+      "shuffled_prot_fit": 5.234
+    },
+    {
+      "pdb_id": "1BC8",
+      "kind": "dna",
+      "duplex": true,
+      "prot_len": 93,
+      "nuc_len": [
+        10,
+        10
+      ],
+      "native_rmsd": 0.367,
+      "shuffled_rmsd": 21.164,
+      "native_prot_fit": 0.363,
+      "shuffled_prot_fit": 1.14
+    },
+    {
+      "pdb_id": "2NL8",
+      "kind": "dna",
+      "duplex": false,
+      "prot_len": 133,
+      "nuc_len": [
+        18
+      ],
+      "native_rmsd": 23.276,
+      "shuffled_rmsd": 30.685,
+      "native_prot_fit": 5.558,
+      "shuffled_prot_fit": 3.964
+    },
+    {
+      "pdb_id": "2DDG",
+      "kind": "dna",
+      "duplex": true,
+      "prot_len": 219,
+      "nuc_len": [
+        15,
+        14
+      ],
+      "native_rmsd": 15.603,
+      "shuffled_rmsd": 21.623,
+      "native_prot_fit": 9.444,
+      "shuffled_prot_fit": 6.508
+    },
+    {
+      "pdb_id": "1PO6",
+      "kind": "dna",
+      "duplex": false,
+      "prot_len": 183,
+      "nuc_len": [
+        11
+      ],
+      "native_rmsd": 1.921,
+      "shuffled_rmsd": 25.805,
+      "native_prot_fit": 0.428,
+      "shuffled_prot_fit": 0.442
+    },
+    {
+      "pdb_id": "1WD1",
+      "kind": "dna",
+      "duplex": false,
+      "prot_len": 66,
+      "nuc_len": [
+        10
+      ],
+      "native_rmsd": 9.649,
+      "shuffled_rmsd": 18.198,
+      "native_prot_fit": 0.559,
+      "shuffled_prot_fit": 0.64
+    },
+    {
+      "pdb_id": "1EMJ",
+      "kind": "dna",
+      "duplex": true,
+      "prot_len": 223,
+      "nuc_len": [
+        9,
+        10
+      ],
+      "native_rmsd": 17.768,
+      "shuffled_rmsd": 41.421,
+      "native_prot_fit": 17.088,
+      "shuffled_prot_fit": 19.056
+    },
+    {
+      "pdb_id": "1JK2",
+      "kind": "dna",
+      "duplex": true,
+      "prot_len": 90,
+      "nuc_len": [
+        11,
+        11
+      ],
+      "native_rmsd": 0.251,
+      "shuffled_rmsd": 2.187,
+      "native_prot_fit": 0.264,
+      "shuffled_prot_fit": 0.447
+    },
+    {
+      "pdb_id": "2G8I",
+      "kind": "rna",
+      "duplex": true,
+      "prot_len": 142,
+      "nuc_len": [
+        6,
+        6
+      ],
+      "native_rmsd": 1.158,
+      "shuffled_rmsd": 8.684,
+      "native_prot_fit": 0.452,
+      "shuffled_prot_fit": 0.747
+    },
+    {
+      "pdb_id": "1SSP",
+      "kind": "dna",
+      "duplex": true,
+      "prot_len": 223,
+      "nuc_len": [
+        10,
+        11
+      ],
+      "native_rmsd": 14.512,
+      "shuffled_rmsd": 21.393,
+      "native_prot_fit": 16.059,
+      "shuffled_prot_fit": 16.576
+    },
+    {
+      "pdb_id": "2ANR",
+      "kind": "rna",
+      "duplex": false,
+      "prot_len": 178,
+      "nuc_len": [
+        25
+      ],
+      "native_rmsd": 4.81,
+      "shuffled_rmsd": 31.124,
+      "native_prot_fit": 4.823,
+      "shuffled_prot_fit": 4.394
+    },
+    {
+      "pdb_id": "2G8K",
+      "kind": "rna",
+      "duplex": true,
+      "prot_len": 142,
+      "nuc_len": [
+        6,
+        6
+      ],
+      "native_rmsd": 1.621,
+      "shuffled_rmsd": 8.962,
+      "native_prot_fit": 0.61,
+      "shuffled_prot_fit": 0.905
+    },
+    {
+      "pdb_id": "2E1C",
+      "kind": "dna",
+      "duplex": true,
+      "prot_len": 171,
+      "nuc_len": [
+        17,
+        17
+      ],
+      "native_rmsd": 36.182,
+      "shuffled_rmsd": 25.327,
+      "native_prot_fit": 11.765,
+      "shuffled_prot_fit": 10.642
+    },
+    {
+      "pdb_id": "1IG7",
+      "kind": "dna",
+      "duplex": true,
+      "prot_len": 58,
+      "nuc_len": [
+        13,
+        16
+      ],
+      "native_rmsd": 0.393,
+      "shuffled_rmsd": 26.473,
+      "native_prot_fit": 0.153,
+      "shuffled_prot_fit": 0.252
+    },
+    {
+      "pdb_id": "2ANN",
+      "kind": "rna",
+      "duplex": false,
+      "prot_len": 178,
+      "nuc_len": [
+        25
+      ],
+      "native_rmsd": 23.226,
+      "shuffled_rmsd": 23.241,
+      "native_prot_fit": 11.019,
+      "shuffled_prot_fit": 3.933
+    },
+    {
+      "pdb_id": "1DP7",
+      "kind": "rna",
+      "duplex": false,
+      "prot_len": 76,
+      "nuc_len": [
+        16
+      ],
+      "native_rmsd": 19.16,
+      "shuffled_rmsd": 22.45,
+      "native_prot_fit": 2.519,
+      "shuffled_prot_fit": 1.382
+    },
+    {
+      "pdb_id": "2G8V",
+      "kind": "rna",
+      "duplex": true,
+      "prot_len": 142,
+      "nuc_len": [
+        6,
+        6
+      ],
+      "native_rmsd": 1.26,
+      "shuffled_rmsd": 16.81,
+      "native_prot_fit": 0.358,
+      "shuffled_prot_fit": 0.402
+    },
+    {
+      "pdb_id": "2G8W",
+      "kind": "rna",
+      "duplex": true,
+      "prot_len": 142,
+      "nuc_len": [
+        6,
+        6
+      ],
+      "native_rmsd": 5.742,
+      "shuffled_rmsd": 12.486,
+      "native_prot_fit": 0.578,
+      "shuffled_prot_fit": 0.493
+    },
+    {
+      "pdb_id": "13CT",
+      "kind": "dna",
+      "duplex": false,
+      "prot_len": 111,
+      "nuc_len": [
+        22
+      ],
+      "native_rmsd": 31.236,
+      "shuffled_rmsd": 38.984,
+      "native_prot_fit": 2.182,
+      "shuffled_prot_fit": 2.173
+    },
+    {
+      "pdb_id": "1PP7",
+      "kind": "dna",
+      "duplex": true,
+      "prot_len": 131,
+      "nuc_len": [
+        13,
+        13
+      ],
+      "native_rmsd": 0.378,
+      "shuffled_rmsd": 10.044,
+      "native_prot_fit": 0.73,
+      "shuffled_prot_fit": 1.17
+    },
+    {
+      "pdb_id": "2G8F",
+      "kind": "rna",
+      "duplex": true,
+      "prot_len": 142,
+      "nuc_len": [
+        6,
+        6
+      ],
+      "native_rmsd": 0.998,
+      "shuffled_rmsd": 10.511,
+      "native_prot_fit": 0.42,
+      "shuffled_prot_fit": 0.433
+    },
+    {
+      "pdb_id": "1CA5",
+      "kind": "dna",
+      "duplex": false,
+      "prot_len": 66,
+      "nuc_len": [
+        8
+      ],
+      "native_rmsd": 13.933,
+      "shuffled_rmsd": 11.958,
+      "native_prot_fit": 1.021,
+      "shuffled_prot_fit": 1.029
+    },
+    {
+      "pdb_id": "1IJW",
+      "kind": "dna",
+      "duplex": true,
+      "prot_len": 52,
+      "nuc_len": [
+        14,
+        14
+      ],
+      "native_rmsd": 3.091,
+      "shuffled_rmsd": 18.973,
+      "native_prot_fit": 2.557,
+      "shuffled_prot_fit": 2.157
+    },
+    {
+      "pdb_id": "2G8H",
+      "kind": "rna",
+      "duplex": true,
+      "prot_len": 142,
+      "nuc_len": [
+        6,
+        6
+      ],
+      "native_rmsd": 1.422,
+      "shuffled_rmsd": 11.299,
+      "native_prot_fit": 0.541,
+      "shuffled_prot_fit": 0.809
+    },
+    {
+      "pdb_id": "2AOQ",
+      "kind": "dna",
+      "duplex": false,
+      "prot_len": 223,
+      "nuc_len": [
+        12
+      ],
+      "native_rmsd": 19.135,
+      "shuffled_rmsd": 21.105,
+      "native_prot_fit": 17.278,
+      "shuffled_prot_fit": 16.728
+    },
+    {
+      "pdb_id": "1F4R",
+      "kind": "dna",
+      "duplex": true,
+      "prot_len": 219,
+      "nuc_len": [
+        13,
+        13
+      ],
+      "native_rmsd": 6.536,
+      "shuffled_rmsd": 16.541,
+      "native_prot_fit": 13.358,
+      "shuffled_prot_fit": 15.104
+    },
+    {
+      "pdb_id": "1R9F",
+      "kind": "rna",
+      "duplex": true,
+      "prot_len": 136,
+      "nuc_len": [
+        21,
+        21
+      ],
+      "native_rmsd": 1.222,
+      "shuffled_rmsd": 17.247,
+      "native_prot_fit": 0.875,
+      "shuffled_prot_fit": 1.216
+    },
+    {
+      "pdb_id": "1CDW",
+      "kind": "dna",
+      "duplex": true,
+      "prot_len": 179,
+      "nuc_len": [
+        16,
+        16
+      ],
+      "native_rmsd": 0.394,
+      "shuffled_rmsd": 33.236,
+      "native_prot_fit": 0.246,
+      "shuffled_prot_fit": 0.361
+    },
+    {
+      "pdb_id": "1AZP",
+      "kind": "dna",
+      "duplex": false,
+      "prot_len": 66,
+      "nuc_len": [
+        8
+      ],
+      "native_rmsd": 16.907,
+      "shuffled_rmsd": 15.619,
+      "native_prot_fit": 0.587,
+      "shuffled_prot_fit": 0.572
+    },
+    {
+      "pdb_id": "1JID",
+      "kind": "rna",
+      "duplex": false,
+      "prot_len": 128,
+      "nuc_len": [
+        29
+      ],
+      "native_rmsd": 48.846,
+      "shuffled_rmsd": 20.554,
+      "native_prot_fit": 14.947,
+      "shuffled_prot_fit": 12.427
+    },
+    {
+      "pdb_id": "2DGC",
+      "kind": "dna",
+      "duplex": false,
+      "prot_len": 63,
+      "nuc_len": [
+        19
+      ],
+      "native_rmsd": 28.253,
+      "shuffled_rmsd": 52.117,
+      "native_prot_fit": 0.871,
+      "shuffled_prot_fit": 1.616
+    },
+    {
+      "pdb_id": "2A66",
+      "kind": "dna",
+      "duplex": true,
+      "prot_len": 113,
+      "nuc_len": [
+        12,
+        12
+      ],
+      "native_rmsd": 0.187,
+      "shuffled_rmsd": 21.893,
+      "native_prot_fit": 0.349,
+      "shuffled_prot_fit": 0.544
+    },
+    {
+      "pdb_id": "1MWI",
+      "kind": "dna",
+      "duplex": false,
+      "prot_len": 168,
+      "nuc_len": [
+        12
+      ],
+      "native_rmsd": 26.11,
+      "shuffled_rmsd": 34.637,
+      "native_prot_fit": 6.728,
+      "shuffled_prot_fit": 8.469
+    },
+    {
+      "pdb_id": "2FL3",
+      "kind": "dna",
+      "duplex": false,
+      "prot_len": 247,
+      "nuc_len": [
+        10
+      ],
+      "native_rmsd": 21.224,
+      "shuffled_rmsd": 23.639,
+      "native_prot_fit": 18.793,
+      "shuffled_prot_fit": 19.507
+    },
+    {
+      "pdb_id": "1A1F",
+      "kind": "dna",
+      "duplex": true,
+      "prot_len": 90,
+      "nuc_len": [
+        11,
+        11
+      ],
+      "native_rmsd": 0.672,
+      "shuffled_rmsd": 7.207,
+      "native_prot_fit": 0.482,
+      "shuffled_prot_fit": 0.611
+    },
+    {
+      "pdb_id": "1JK1",
+      "kind": "dna",
+      "duplex": true,
+      "prot_len": 90,
+      "nuc_len": [
+        11,
+        11
+      ],
+      "native_rmsd": 0.181,
+      "shuffled_rmsd": 5.049,
+      "native_prot_fit": 0.278,
+      "shuffled_prot_fit": 0.427
+    },
+    {
+      "pdb_id": "2HW8",
+      "kind": "rna",
+      "duplex": false,
+      "prot_len": 228,
+      "nuc_len": [
+        36
+      ],
+      "native_rmsd": 2.635,
+      "shuffled_rmsd": 22.815,
+      "native_prot_fit": 1.774,
+      "shuffled_prot_fit": 5.779
+    },
+    {
+      "pdb_id": "1C8C",
+      "kind": "dna",
+      "duplex": false,
+      "prot_len": 64,
+      "nuc_len": [
+        8
+      ],
+      "native_rmsd": 16.757,
+      "shuffled_rmsd": 13.444,
+      "native_prot_fit": 1.064,
+      "shuffled_prot_fit": 1.054
+    }
+  ]
+}

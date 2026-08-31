@@ -1,0 +1,16 @@
+[M4] stratified reference set: n=94 pChEMBL -1.91..2.79
+[M4] arm 'wildtype': 94 inputs -> ../artifacts/stage4/m4d/wildtype/outputs
+  [boltz] boltz predict ../artifacts/stage4/m4d/wildtype/inputs --out_dir ../artifacts/stage4/m4d/wildtype/outputs --diffusion_samples 1 --output_format pdb --num_workers 4 --no_kernels
+[M4] arm 'wildtype': n=94  rho=-0.6090
+[M4] arm 'shuffled': 94 inputs -> ../artifacts/stage4/m4d/shuffled/outputs
+  [boltz] boltz predict ../artifacts/stage4/m4d/shuffled/inputs --out_dir ../artifacts/stage4/m4d/shuffled/outputs --diffusion_samples 1 --output_format pdb --num_workers 4 --no_kernels
+[M4] arm 'shuffled': n=94  rho=-0.3389
+==============================================================================
+STAGE-4 M4 — BOLTZ-2 RECEPTOR-DEPENDENCE ABLATION (limitation L2)
+==============================================================================
+  arm wildtype  : n=94  rho=-0.609
+  arm shuffled  : n=94  rho=-0.3389
+  delta |rho| (wt - shuffled) : 0.2701   (pass >= 0.3, weak >= 0.1)
+  VERDICT                     : WEAK
+  -> Partial receptor dependence. Boltz-2 must NOT be the sole label source. Orthogonal-signal triangulation (physics tier + competitive ranking) is promoted from recommended to mandatory in Stage 5.
+  artifact                    : ../artifacts/stage4/m4d_l2_n94.json

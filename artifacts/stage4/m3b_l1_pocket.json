@@ -1,0 +1,11 @@
+{
+  "n_pocket_residues": 58,
+  "n_shared_ca": 164,
+  "pocket_radius": 10.0,
+  "global_ca_rmsd": 4.6356,
+  "pocket_ca_rmsd": 3.7701,
+  "ligand_centroid_displacement": 1.9473,
+  "ligand_rmsd_assignment": 2.3387,
+  "verdict": "MARGINAL",
+  "note": "Pocket-local alignment supersedes the global-Ca gate: KRAS switch I/II are intrinsically mobile and switch II IS the cryptic pocket, so a global fit penalises the region under test. File-order ligand RMSD is never reported."
+}

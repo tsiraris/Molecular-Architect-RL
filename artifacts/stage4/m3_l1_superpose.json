@@ -1,0 +1,17 @@
+{
+  "limitation": "L1_cryptic_switchII_pocket",
+  "n_shared_ca": 164,
+  "ca_rmsd": 4.6356,
+  "ligand_centroid_displacement": 1.4244,
+  "ligand_rmsd": 4.7664,
+  "rmsd_note": "per-atom RMSD in file order; not symmetry-corrected",
+  "decision_metric_used": "ligand_rmsd",
+  "thresholds": {
+    "ca_uninterpretable": 3.0,
+    "pass": 2.0,
+    "marginal": 5.0
+  },
+  "verdict": "UNINTERPRETABLE",
+  "action": "Backbone superposition failed. Verify chain ids and residue numbering before interpreting any ligand statistic. Do NOT record this as L1 evidence.",
+  "supersedes": "The Stage-3 figure of 19.1 A was a direct centroid comparison without Ca superposition and is void. This artifact replaces it."
+}

@@ -1,0 +1,27 @@
+[M4] stratified reference set: n=94 pChEMBL -1.91..2.79
+[M4] arm 'wildtype': 94 inputs -> ../artifacts/stage4/m4b/wildtype/outputs
+  [boltz] boltz predict ../artifacts/stage4/m4b/wildtype/inputs --out_dir ../artifacts/stage4/m4b/wildtype/outputs --diffusion_samples 1 --output_format pdb --no_kernels
+[M4] arm 'wildtype': n=94  rho=-0.4301
+[M4] arm 'shuffled': 94 inputs -> ../artifacts/stage4/m4b/shuffled/outputs
+  [boltz] boltz predict ../artifacts/stage4/m4b/shuffled/inputs --out_dir ../artifacts/stage4/m4b/shuffled/outputs --diffusion_samples 1 --output_format pdb --no_kernels
+[M4] arm 'shuffled': n=94  rho=-0.4482
+==============================================================================
+STAGE-4 M4 — BOLTZ-2 RECEPTOR-DEPENDENCE ABLATION (limitation L2)
+==============================================================================
+  arm wildtype  : n=94  rho=-0.4301
+  arm shuffled  : n=94  rho=-0.4482
+  delta |rho| (wt - shuffled) : -0.0181   (pass >= 0.3, weak >= 0.1)
+  VERDICT                     : FAIL
+  -> Boltz-2 affinity is essentially receptor-independent here: rho = -0.722 is a LIGAND PRIOR, not structure-based prediction. DEMOTE Boltz-2 from oracle to prior. This is a negative result and it is the most defensible finding in the project - report it prominently rather than burying it.
+  artifact                    : ../artifacts/stage4/m4b_l2_n94.json
+SALVAGE: {"wildtype": {"n": 94, "rho": -0.4301, "abs_rho": 0.4301, "p": 1.5162861523171533e-05}, "shuffled": {"n": 94, "rho": -0.4482, "abs_rho": 0.4482, "p": 5.886889831499885e-06}, "delta_abs_rho": -0.0181, "note": "SALVAGE recompute from on-disk affinity JSONs; may cover a partial arm."}
+
+aws: [ERROR]: An error occurred (ParamValidation): argument operation: Found invalid choice 'stop-space'
+
+
+usage: aws [options] <command> <subcommand> [<subcommand> ...] [parameters]
+To see help text, you can run:
+
+  aws help
+  aws <command> help
+  aws <command> <subcommand> help

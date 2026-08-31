@@ -1,0 +1,28 @@
+{
+  "limitation": "L2_boltz2_memorisation",
+  "protocol": "Bret, Sindt & Rognan, J. Chem. Inf. Model. 2026, 66(3):1511-1521",
+  "n_ref_requested": 94,
+  "msa_shared_across_arms": true,
+  "arms": {
+    "wildtype": {
+      "n": 94,
+      "rho": -0.609,
+      "abs_rho": 0.609,
+      "p_value": 7.40058014359067e-11
+    },
+    "shuffled": {
+      "n": 94,
+      "rho": -0.3389,
+      "abs_rho": 0.3389,
+      "p_value": 0.0008346652479714135
+    }
+  },
+  "delta_abs_rho_wildtype_minus_shuffled": 0.2701,
+  "thresholds": {
+    "pass": 0.3,
+    "weak": 0.1
+  },
+  "sign_note": "affinity_pred_value is log10(IC50/uM): LOWER binds STRONGER, so a correct correlation against pChEMBL is NEGATIVE. Magnitudes are compared; the sign is preserved unflipped in the per-arm records.",
+  "verdict": "WEAK",
+  "action": "Partial receptor dependence. Boltz-2 must NOT be the sole label source. Orthogonal-signal triangulation (physics tier + competitive ranking) is promoted from recommended to mandatory in Stage 5."
+}

@@ -1,0 +1,11 @@
+# Canonical target registry. Every script reads identifiers from here.
+# Adding a target means editing this file only.
+CA2:       {chembl: CHEMBL205,     assay: Ki,   pdb: 1G54, chains: [A]}
+THROMBIN:  {chembl: CHEMBL204,     assay: Ki,   pdb: 1H8D, chains: [H, L]}
+HIVPR:     {chembl: CHEMBL243,     assay: Ki,   pdb: 1HXW, chains: [A, B]}
+ERA:       {chembl: CHEMBL206,     assay: IC50, pdb: 3ERT, chains: [A]}
+BRD4:      {chembl: CHEMBL1163125, assay: IC50, pdb: 3MXF, chains: [A]}
+MDM2:      {chembl: CHEMBL5023,    assay: IC50, pdb: 4HG7, chains: [A]}
+HSP90:     {chembl: CHEMBL3880,    assay: IC50, pdb: 2XJX, chains: [A]}
+CDK2:      {chembl: CHEMBL301,     assay: IC50, pdb: 1KE7, chains: [A]}
+KRAS_G12C: {chembl: CHEMBL2189121, assay: IC50, pdb: 6OIM, chains: [A]}

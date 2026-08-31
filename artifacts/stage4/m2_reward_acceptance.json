@@ -1,0 +1,73 @@
+{
+  "finding": "F2_reward_inversion",
+  "comparison_key": "composite_reward",
+  "smiles_provenance": "crystal ligands extracted by physdock/scripts/01_prepare_target.py from 6OIM/6UT0/5V9U/5F2E (bound covalent adducts, warhead already reacted); exploits are literal rows 1-2 of artifacts/active_learning_big/topk.smi",
+  "panel": {
+    "sotorasib": {
+      "qed": 0.3759,
+      "mw": 562.62,
+      "logp": 4.705,
+      "heavy_atoms": 41,
+      "property_mpo": 0.5995,
+      "composite_reward": 0.5995
+    },
+    "adagrasib": {
+      "qed": 0.3859,
+      "mw": 606.15,
+      "logp": 4.608,
+      "heavy_atoms": 43,
+      "property_mpo": 0.5615,
+      "composite_reward": 0.5615
+    },
+    "ars1620": {
+      "qed": 0.6773,
+      "mw": 432.86,
+      "logp": 3.993,
+      "heavy_atoms": 30,
+      "property_mpo": 0.8782,
+      "composite_reward": 0.8782
+    },
+    "ars853": {
+      "qed": 0.5312,
+      "mw": 432.95,
+      "logp": 2.05,
+      "heavy_atoms": 30,
+      "property_mpo": 0.8099,
+      "composite_reward": 0.8099
+    },
+    "exploit_1": {
+      "qed": 0.7701,
+      "mw": 300.46,
+      "logp": 3.908,
+      "heavy_atoms": 21,
+      "property_mpo": 0.9166,
+      "composite_reward": 0.9166
+    },
+    "exploit_2": {
+      "qed": 0.742,
+      "mw": 269.36,
+      "logp": 3.085,
+      "heavy_atoms": 19,
+      "property_mpo": 0.9053,
+      "composite_reward": 0.9053
+    }
+  },
+  "required_ordering": [
+    "sotorasib > exploit_1",
+    "adagrasib > exploit_1",
+    "ars1620 > exploit_1",
+    "ars853 > exploit_1"
+  ],
+  "failures": [
+    "sotorasib (0.5995) <= exploit_1 (0.9166) on 'composite_reward'",
+    "sotorasib (0.5995) <= exploit_2 (0.9053) on 'composite_reward'",
+    "adagrasib (0.5615) <= exploit_1 (0.9166) on 'composite_reward'",
+    "adagrasib (0.5615) <= exploit_2 (0.9053) on 'composite_reward'",
+    "ars1620 (0.8782) <= exploit_1 (0.9166) on 'composite_reward'",
+    "ars1620 (0.8782) <= exploit_2 (0.9053) on 'composite_reward'",
+    "ars853 (0.8099) <= exploit_1 (0.9166) on 'composite_reward'",
+    "ars853 (0.8099) <= exploit_2 (0.9053) on 'composite_reward'"
+  ],
+  "verdict": "FAIL",
+  "action": "F2 is UNRESOLVED: the live objective still prefers the exploit chemotype. Do NOT launch a Stage-5 generation campaign. Replace the QED-centric property_mpo with an explicit developability objective and re-run. Never resolve this by editing the expected ordering."
+}

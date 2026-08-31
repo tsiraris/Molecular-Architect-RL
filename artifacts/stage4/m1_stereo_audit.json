@@ -1,0 +1,19 @@
+{
+  "featurizer_fault": "R1_stereochemical_collapse",
+  "n_rows_in_csv": 2738,
+  "n_parsed": 2738,
+  "n_unparsed": 0,
+  "n_collided": 314,
+  "collision_frac": 0.11468,
+  "mean_within_group_sd_pchembl": 0.39634,
+  "max_within_group_sd_pchembl": 1.62,
+  "total_label_variance": 1.11976,
+  "noise_share_of_variance": 0.02826,
+  "implied_v1_correlation_ceiling": 0.98577,
+  "thresholds": {
+    "collision_frac": 0.02,
+    "within_group_sd": 0.2
+  },
+  "verdict": "MATERIAL",
+  "action": "R1 is material: attach this confound to every Stage-3 holdout-Spearman number, and run the v1-vs-v2 surrogate A/B (M2) before any Stage-5 work."
+}

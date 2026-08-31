@@ -1,0 +1,21 @@
+nohup: ignoring input
+[M4] stratified reference set: n=30 pChEMBL 2.70..9.85
+[M4] arm 'wildtype': 30 inputs -> ../artifacts/stage4/m4_l2/wildtype/outputs
+  [boltz] boltz predict ../artifacts/stage4/m4_l2/wildtype/inputs --out_dir ../artifacts/stage4/m4_l2/wildtype/outputs --diffusion_samples 1 --output_format pdb --no_kernels
+[M4] arm 'wildtype': n=27  rho=-0.4680
+[M4] arm 'mutant': 30 inputs -> ../artifacts/stage4/m4_l2/mutant/outputs
+  [boltz] boltz predict ../artifacts/stage4/m4_l2/mutant/inputs --out_dir ../artifacts/stage4/m4_l2/mutant/outputs --diffusion_samples 1 --output_format pdb --no_kernels
+[M4] arm 'mutant': n=27  rho=-0.3220
+[M4] arm 'shuffled': 30 inputs -> ../artifacts/stage4/m4_l2/shuffled/outputs
+  [boltz] boltz predict ../artifacts/stage4/m4_l2/shuffled/inputs --out_dir ../artifacts/stage4/m4_l2/shuffled/outputs --diffusion_samples 1 --output_format pdb --no_kernels
+[M4] arm 'shuffled': n=27  rho=-0.3596
+==============================================================================
+STAGE-4 M4 — BOLTZ-2 RECEPTOR-DEPENDENCE ABLATION (limitation L2)
+==============================================================================
+  arm wildtype  : n=27  rho=-0.468
+  arm mutant    : n=27  rho=-0.322
+  arm shuffled  : n=27  rho=-0.3596
+  delta |rho| (wt - shuffled) : 0.1084   (pass >= 0.3, weak >= 0.1)
+  VERDICT                     : WEAK
+  -> Partial receptor dependence. Boltz-2 must NOT be the sole label source. Orthogonal-signal triangulation (physics tier + competitive ranking) is promoted from recommended to mandatory in Stage 5.
+  artifact                    : ../artifacts/stage4/m4_l2_ablation.json

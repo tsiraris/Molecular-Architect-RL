@@ -1,0 +1,16 @@
+{
+  "wildtype": {
+    "n": 94,
+    "rho": -0.4301,
+    "abs_rho": 0.4301,
+    "p": 1.5162861523171533e-05
+  },
+  "shuffled": {
+    "n": 94,
+    "rho": -0.4482,
+    "abs_rho": 0.4482,
+    "p": 5.886889831499885e-06
+  },
+  "delta_abs_rho": -0.0181,
+  "note": "SALVAGE recompute from on-disk affinity JSONs; may cover a partial arm."
+}

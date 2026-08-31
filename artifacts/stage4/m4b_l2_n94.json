@@ -1,0 +1,28 @@
+{
+  "limitation": "L2_boltz2_memorisation",
+  "protocol": "Bret, Sindt & Rognan, J. Chem. Inf. Model. 2026, 66(3):1511-1521",
+  "n_ref_requested": 94,
+  "msa_shared_across_arms": true,
+  "arms": {
+    "wildtype": {
+      "n": 94,
+      "rho": -0.4301,
+      "abs_rho": 0.4301,
+      "p_value": 1.5162861523171533e-05
+    },
+    "shuffled": {
+      "n": 94,
+      "rho": -0.4482,
+      "abs_rho": 0.4482,
+      "p_value": 5.886889831499885e-06
+    }
+  },
+  "delta_abs_rho_wildtype_minus_shuffled": -0.0181,
+  "thresholds": {
+    "pass": 0.3,
+    "weak": 0.1
+  },
+  "sign_note": "affinity_pred_value is log10(IC50/uM): LOWER binds STRONGER, so a correct correlation against pChEMBL is NEGATIVE. Magnitudes are compared; the sign is preserved unflipped in the per-arm records.",
+  "verdict": "FAIL",
+  "action": "Boltz-2 affinity is essentially receptor-independent here: rho = -0.722 is a LIGAND PRIOR, not structure-based prediction. DEMOTE Boltz-2 from oracle to prior. This is a negative result and it is the most defensible finding in the project - report it prominently rather than burying it."
+}
