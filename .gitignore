@@ -1,0 +1,115 @@
+# =====================================================================================
+# .gitignore — Molecular-Architect-RL
+# =====================================================================================
+# STRUCTURE OF THIS FILE
+# Git cannot re-include a file whose parent directory is excluded. Selective-keep blocks
+# below therefore exclude directory CONTENTS (`dir/*`) and re-include level by level,
+# rather than excluding the directory itself. A `#` opens a comment only at the start of
+# a line; a trailing `#` becomes part of the pattern.
+# =====================================================================================
+
+# --- Python -------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# --- OS / editor ---------------------------------------------------------------------
+.DS_Store
+.vscode/
+.idea/
+~$*
+
+# --- Weights & Biases (machine-generated run state, fully regenerable) ---------------
+wandb/
+wandb-debug*.log
+
+# --- Model checkpoints (regenerable, large) -----------------------------------------
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# --- Data artifacts (regenerable: ChEMBL pull, merged set, pocket vector, structures) -
+data/*.csv
+data/kras/
+*.npy
+
+# --- Docking poses (regenerable intermediate output) --------------------------------
+results/stage2/poses/
+results/stage3/poses/
+results/stage 2 results/poses/
+results/stage 3 results/poses/
+
+# --- Archives / big binaries --------------------------------------------------------
+*.zip
+*.tgz
+*.tar
+*.tar.gz
+
+# --- Office docs (the Summary lives outside the repo) -------------------------------
+*.docx
+*.doc
+*.xml
+
+# --- Markdown: keep the READMEs and the results writeups, ignore scratch notes -------
+# Folder READMEs are documentation and MUST be tracked, so README.md is re-included at
+# any depth. `!**/README.md` is what makes the per-folder documentation pass work at all.
+*.md
+!README.md
+!**/README.md
+!STAGE2_RESULTS.md
+!STAGE1_MASTER_REFERENCE.md
+!src/contam/PREREG_CONTAM_20260814.md
+Bibliography/
+
+# =====================================================================================
+# ARTIFACTS — selective keep: distilled measurement outputs are tracked, training
+# checkpoints and raw prediction trees are not.
+# =====================================================================================
+artifacts/*
+
+# Stage 4 — keep the distilled measurement outputs and the small m5 surrogate models.
+!artifacts/stage4/
+artifacts/stage4/**/predictions/
+artifacts/stage4/**/*.pkl
+# The global `checkpoints/` rule above excludes any directory of that name at any depth,
+# and an excluded directory cannot be descended into, so it must be re-included here
+# before the small m5 surrogate models inside it can be kept.
+!artifacts/stage4/checkpoints/
+!artifacts/stage4/**/*.pt
+
+# Stage 5 — keep the distilled verdicts and the contamination audit; drop raw sweeps.
+!artifacts/stage5/
+artifacts/stage5/*
+!artifacts/stage5/*.json
+!artifacts/stage5/*.csv
+!artifacts/stage5/*.npz
+!artifacts/stage5/contam/
+artifacts/stage5/contam/*
+!artifacts/stage5/contam/*.json
+!artifacts/stage5/contam/*.csv
+!artifacts/stage5/panel/
+artifacts/stage5/panel/*
+!artifacts/stage5/panel/*.npz
+artifacts/stage5/apo_sweep*/
+artifacts/stage5/holo_control/
+
+# =====================================================================================
+# PHYSDOCK — exclude the heavy reproducible outputs, keep the small inputs and the
+# distilled reference table.
+# =====================================================================================
+physdock/results/boltz/preds/
+physdock/results/boltz/inputs/
+physdock/results/diffdock/
+physdock/results/physics/
+physdock/results/ensemble/
+physdock/results/**/*.pdb
+physdock/results/**/*.cif
+!physdock/results/boltz/boltz.csv
+
+# --- Local tooling output ------------------------------------------------------------
+_inventory/
+
+# Jupyter checkpoint caches (machine noise, never authored)
+.ipynb_checkpoints/

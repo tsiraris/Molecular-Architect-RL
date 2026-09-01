@@ -1,0 +1,94 @@
+"""
+======================================================================================
+Stage-5 Panel — gnina Docking Campaign Across Seven Targets
+======================================================================================
+
+Role in the Pipeline:
+This script produces the gnina half of the nine-target oracle panel, docking 94 stratified
+reference ligands into each of seven additional proteins. The panel exists to answer the
+question a single target cannot: is an effect measured on KRAS a property of the
+METHOD or of KRAS? Seven targets spanning distinct binding physics — Zn coordination in CA2, a
+charged salt bridge in thrombin, an enclosed hydrophobic cavity in ERalpha, an acetyl-lysine
+reader pocket in BRD4, a protein-protein interface in MDM2, an ATP-site chaperone in HSP90, and
+an aspartyl protease in HIV-1 PR — turn a single result into a characterisation.
+
+How it Works:
+For each target the script loads the stratified 94-molecule table, the pocket centre and the
+prepared receptor, fires one probe molecule to prove CNN rescoring is live, then docks the whole
+set. CNNaffinity and the raw Vina affinity are both retained, because Stage 5 later needed them
+separately: Vina is NOT an independent third opinion, since CNN rescoring runs on Vina-generated
+poses, and demonstrating that shared-computation dependence required both columns from the same
+run. Predictions, labels and SMILES are written into a single npz per target, so the three can
+never be separated and re-paired by filename convention later.
+
+Concurrency And Cost:
+gnina is CPU-bound and Boltz-2 is GPU-bound, so this campaign is launched ALONGSIDE the Boltz
+job on the same instance at near-zero contention — roughly a 2x wall-clock saving on the mixed
+campaign. The per-target existence check makes the script idempotent, so an interrupted run
+resumes at the first incomplete target instead of re-docking everything; on a spot-interruptible
+space this is the difference between losing minutes and losing hours.
+
+Why the Probe Exists:
+When gnina is absent from PATH, `dock_smiles` falls back to smina without raising — `ok=True`, a
+valid Vina affinity, `cnn_affinity=None` — so a whole campaign can complete and yield nothing
+usable. The remedy is `export PATH="$HOME/bin:$PATH"` before launching, required in each fresh
+environment.
+
+CLI:
+    python data/panel/run_gnina.py
+"""
+
+import sys, numpy as np, pandas as pd, pathlib
+sys.path.insert(0, ".")
+from oracle.dock import dock_smiles, dock_many
+from scipy.stats import spearmanr
+
+# -----------------------------------------------------------------------------------------
+# Campaign Configuration: The seven panel targets beyond KRAS and CDK2, and the output
+# directory for their shards. The list order is the execution order, and it is fixed so that a
+# resumed run reports targets in the same sequence as the original transcript.
+# -----------------------------------------------------------------------------------------
+P = ["CA2","THROMBIN","HIVPR","ERA","BRD4","MDM2","HSP90"]                                  # The seven panel targets, deliberately spanning distinct binding physics rather than one protein family
+out = pathlib.Path("../artifacts/stage5/panel"); out.mkdir(parents=True, exist_ok=True)     # Destination for the per-target shards, created on demand so a fresh space needs no manual preparation
+
+# -----------------------------------------------------------------------------------------
+# Per-Target Docking Loop: Each target is independent, so the loop is restartable at target
+# granularity. The existence check makes the whole script idempotent: an interrupted campaign
+# resumes at the first incomplete target rather than re-docking everything, which matters on a
+# space that can be stopped or resized at any point.
+# -----------------------------------------------------------------------------------------
+for t in P:                                                                                 # Walk the seven targets in fixed order, so a resumed run's transcript matches the original
+    f = out/f"{t}_gnina.npz"                                                                # This target's shard path, which doubles as the completion marker for the resume check
+    if f.exists(): print(f"[{t}] already done, skipping", flush=True); continue             # Skip any target already docked, making the campaign idempotent across interruptions
+    d = pd.read_csv(f"../data/panel/prep/{t}_ref94.csv")                                    # The 94 potency-stratified reference ligands for this target, with their measured pChEMBL labels
+    ctr = tuple(float(v) for v in np.load(f"../data/panel/prep/{t}_centre.npy"))            # Pocket centre derived by preflight.py from the crystal ligand, cast to plain floats for the docking API
+    rec = f"../data/panel/prep/{t}_receptor.pdbqt"                                          # The prepared receptor for this target; note the pdbqt is regenerated by obabel on every fresh space and is never in a tarball
+
+    # -------------------------------------------------------------------------------------
+    # FAIL FAST: gnina absent from PATH falls back to smina silently - ok=True, valid Vina
+    # affinity, cnn_affinity=None, and a whole campaign can complete yielding nothing already.
+    # The probe is per-target rather than once at start-up, because it costs seconds and also
+    # proves this target's receptor and centre are readable before its own batch begins.
+    # -------------------------------------------------------------------------------------
+    p = dock_smiles(d.smiles.iloc[0], rec, ctr)                                             # Dock one molecule through the full production path before committing this target's batch
+    assert p.ok and p.cnn_affinity is not None, f"[{t}] CNN unavailable (cnn={p.cnn_affinity})"  # Require a non-None CNN score specifically; the silent smina fallback returns ok=True and would otherwise pass
+
+    # -------------------------------------------------------------------------------------
+    # Dock, Retain Both Score Columns, And Persist: CNNaffinity is the panel's primary gnina
+    # score, but the raw Vina affinity is retained from the SAME run because Stage 5 needed it
+    # to demonstrate that Vina is not an independent third opinion — CNN rescoring runs on
+    # Vina-generated poses, so the two share computation. Predictions, labels and structures
+    # are written into one shard so they can never be re-paired by filename convention.
+    # -------------------------------------------------------------------------------------
+    res = dock_many(list(d.smiles), rec, ctr)                                               # Dock this target's full 94-molecule set with the campaign's fixed parameters
+    cnn = np.array([x.cnn_affinity if (x.ok and x.cnn_affinity is not None) else np.nan for x in res])  # CNNaffinity per molecule, NaN on failure so the array stays index-aligned with the label table
+    vin = np.array([x.affinity if (x.ok and x.affinity is not None) else np.nan for x in res])  # Raw Vina affinity from the same run, retained to test third-oracle independence rather than assume it
+    np.savez(f, cnn=cnn, vina=vin, y=d.pchembl.to_numpy(float), smiles=d.smiles.to_numpy()) # Persist both score columns beside labels AND structures, so any later join can key on verified identity
+    m = np.isfinite(cnn)                                                                    # Mask of molecules that produced a usable CNN score, doubling as this target's completion rate
+    print(f"[{t}] n={m.sum()}/94 rho={spearmanr(cnn[m], d.pchembl.to_numpy(float)[m])[0]:+.4f}", flush=True)  # Report completion and rank correlation as each target finishes, flushed so progress survives an abrupt kernel death
+
+# -----------------------------------------------------------------------------------------
+# Campaign Terminator: A single unambiguous line marking that every target completed, so a
+# transcript can be checked for completion without counting seven per-target lines.
+# -----------------------------------------------------------------------------------------
+print("GNINA CAMPAIGN COMPLETE")                                                            # Explicit completion marker, distinguishing a finished campaign from one killed after its last printed target

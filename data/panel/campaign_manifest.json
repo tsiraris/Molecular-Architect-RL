@@ -1,0 +1,79 @@
+{
+  "CA2": {
+    "n": 94,
+    "pdb": "1G54",
+    "chembl": "CHEMBL205",
+    "stype": "Ki",
+    "prot_len": 259,
+    "pchembl_range": [
+      1.05,
+      9.85
+    ]
+  },
+  "THROMBIN": {
+    "n": 94,
+    "pdb": "1H8D",
+    "chembl": "CHEMBL204",
+    "stype": "Ki",
+    "prot_len": 260,
+    "pchembl_range": [
+      4.0,
+      11.0
+    ]
+  },
+  "HIVPR": {
+    "n": 94,
+    "pdb": "1HXW",
+    "chembl": "CHEMBL243",
+    "stype": "Ki",
+    "prot_len": 99,
+    "pchembl_range": [
+      4.04,
+      11.0
+    ]
+  },
+  "ERA": {
+    "n": 94,
+    "pdb": "3ERT",
+    "chembl": "CHEMBL206",
+    "stype": "IC50",
+    "prot_len": 261,
+    "pchembl_range": [
+      4.0,
+      11.0
+    ]
+  },
+  "BRD4": {
+    "n": 94,
+    "pdb": "3MXF",
+    "chembl": "CHEMBL1163125",
+    "stype": "IC50",
+    "prot_len": 127,
+    "pchembl_range": [
+      2.16,
+      9.37
+    ]
+  },
+  "MDM2": {
+    "n": 94,
+    "pdb": "4HG7",
+    "chembl": "CHEMBL5023",
+    "stype": "IC50",
+    "prot_len": 97,
+    "pchembl_range": [
+      4.055,
+      10.4
+    ]
+  },
+  "HSP90": {
+    "n": 94,
+    "pdb": "2XJX",
+    "chembl": "CHEMBL3880",
+    "stype": "IC50",
+    "prot_len": 249,
+    "pchembl_range": [
+      4.02,
+      9.27
+    ]
+  }
+}

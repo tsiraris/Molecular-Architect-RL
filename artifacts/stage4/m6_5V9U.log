@@ -1,0 +1,98 @@
+[M6] 5V9U: centre (-8.76, 8.42, 13.89)
+docking[gnina-gpu]:   0%|          | 0/94 [00:00<?, ?it/s][12:36:39] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:   1%|          | 1/94 [00:17<26:59, 17.41s/it][12:37:13] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:   2%|▏         | 2/94 [00:51<41:39, 27.17s/it][12:37:36] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:   3%|▎         | 3/94 [01:13<38:00, 25.06s/it][12:38:10] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:   4%|▍         | 4/94 [01:48<43:01, 28.69s/it][12:38:44] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:   5%|▌         | 5/94 [02:21<45:08, 30.43s/it][12:39:23] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:   6%|▋         | 6/94 [03:00<49:01, 33.43s/it][12:39:45] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:   7%|▋         | 7/94 [03:23<43:17, 29.85s/it][12:40:08] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:   9%|▊         | 8/94 [03:46<39:33, 27.60s/it][12:40:27] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  10%|▉         | 9/94 [04:05<35:28, 25.04s/it][12:41:02] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  11%|█         | 10/94 [04:39<39:04, 27.91s/it][12:41:33] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  12%|█▏        | 11/94 [05:11<40:11, 29.05s/it][12:41:53] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  13%|█▎        | 12/94 [05:31<35:55, 26.28s/it][12:42:33] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  14%|█▍        | 13/94 [06:10<40:46, 30.20s/it][12:43:12] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  15%|█▍        | 14/94 [06:49<43:47, 32.85s/it][12:43:45] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  16%|█▌        | 15/94 [07:22<43:18, 32.89s/it][12:44:15] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  17%|█▋        | 16/94 [07:53<41:48, 32.16s/it][12:44:42] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  18%|█▊        | 17/94 [08:20<39:17, 30.61s/it][12:45:08] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  19%|█▉        | 18/94 [08:45<36:51, 29.09s/it][12:45:40] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  20%|██        | 19/94 [09:17<37:25, 29.95s/it][12:45:54] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  21%|██▏       | 20/94 [09:32<31:22, 25.43s/it][12:46:30] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  22%|██▏       | 21/94 [10:07<34:33, 28.41s/it][12:46:54] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  23%|██▎       | 22/94 [10:32<32:40, 27.23s/it][12:47:30] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  24%|██▍       | 23/94 [11:08<35:19, 29.85s/it][12:48:23] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  26%|██▌       | 24/94 [12:01<42:51, 36.74s/it][12:48:41] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  27%|██▋       | 25/94 [12:19<35:55, 31.24s/it][12:49:25] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  28%|██▊       | 26/94 [13:03<39:31, 34.88s/it][12:49:51] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  29%|██▊       | 27/94 [13:29<35:58, 32.22s/it][12:50:38] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  30%|██▉       | 28/94 [14:15<40:16, 36.61s/it][12:51:13] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  31%|███       | 29/94 [14:51<39:21, 36.33s/it][12:51:32] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  32%|███▏      | 30/94 [15:09<32:59, 30.93s/it][12:52:13] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  33%|███▎      | 31/94 [15:51<35:48, 34.10s/it][12:53:01] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  34%|███▍      | 32/94 [16:39<39:26, 38.17s/it][12:53:27] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  35%|███▌      | 33/94 [17:05<35:10, 34.60s/it][12:54:04] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  36%|███▌      | 34/94 [17:42<35:19, 35.33s/it][12:54:39] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  37%|███▋      | 35/94 [18:17<34:36, 35.19s/it][12:55:05] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  38%|███▊      | 36/94 [18:43<31:26, 32.53s/it][12:55:22] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  39%|███▉      | 37/94 [19:00<26:20, 27.73s/it][12:55:50] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  40%|████      | 38/94 [19:28<26:00, 27.86s/it][12:56:37] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  41%|████▏     | 39/94 [20:14<30:42, 33.49s/it][12:56:51] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  43%|████▎     | 40/94 [20:28<24:53, 27.66s/it][12:57:34] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  44%|████▎     | 41/94 [21:12<28:32, 32.31s/it][12:58:06] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  45%|████▍     | 42/94 [21:44<27:59, 32.29s/it][12:58:34] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  46%|████▌     | 43/94 [22:12<26:26, 31.11s/it][12:59:13] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  47%|████▋     | 44/94 [22:50<27:42, 33.25s/it][12:59:38] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  48%|████▊     | 45/94 [23:15<25:08, 30.79s/it][13:00:23] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  49%|████▉     | 46/94 [24:01<28:10, 35.21s/it][13:00:48] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  50%|█████     | 47/94 [24:25<25:01, 31.94s/it][13:01:35] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  51%|█████     | 48/94 [25:13<28:05, 36.64s/it][13:02:01] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  52%|█████▏    | 49/94 [25:39<25:00, 33.34s/it][13:03:07] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  53%|█████▎    | 50/94 [26:44<31:35, 43.08s/it][13:03:36] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  54%|█████▍    | 51/94 [27:14<27:53, 38.92s/it][13:04:08] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  55%|█████▌    | 52/94 [27:45<25:42, 36.74s/it][13:04:54] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  56%|█████▋    | 53/94 [28:32<27:05, 39.64s/it][13:05:29] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  57%|█████▋    | 54/94 [29:06<25:28, 38.20s/it][13:06:15] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  59%|█████▊    | 55/94 [29:53<26:21, 40.56s/it][13:06:42] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  60%|█████▉    | 56/94 [30:20<23:13, 36.67s/it][13:07:11] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  61%|██████    | 57/94 [30:49<21:05, 34.21s/it][13:07:46] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  62%|██████▏   | 58/94 [31:24<20:41, 34.47s/it][13:08:16] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  63%|██████▎   | 59/94 [31:54<19:22, 33.20s/it][13:08:52] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  64%|██████▍   | 60/94 [32:30<19:15, 33.97s/it][13:09:14] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  65%|██████▍   | 61/94 [32:52<16:46, 30.50s/it][13:09:52] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  66%|██████▌   | 62/94 [33:29<17:21, 32.56s/it][13:10:23] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  67%|██████▋   | 63/94 [34:01<16:35, 32.11s/it][13:10:48] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  68%|██████▊   | 64/94 [34:26<15:00, 30.01s/it][13:11:21] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  69%|██████▉   | 65/94 [34:59<14:59, 31.02s/it][13:12:01] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  70%|███████   | 66/94 [35:39<15:43, 33.69s/it][13:12:30] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  71%|███████▏  | 67/94 [36:08<14:31, 32.28s/it][13:12:47] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  72%|███████▏  | 68/94 [36:25<12:01, 27.74s/it][13:13:14] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  73%|███████▎  | 69/94 [36:52<11:27, 27.51s/it][13:13:50] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  74%|███████▍  | 70/94 [37:27<11:57, 29.88s/it][13:14:22] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  76%|███████▌  | 71/94 [38:00<11:42, 30.53s/it][13:14:50] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  77%|███████▋  | 72/94 [38:27<10:53, 29.71s/it][13:15:21] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  78%|███████▊  | 73/94 [38:58<10:31, 30.09s/it][13:15:32] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  79%|███████▊  | 74/94 [39:10<08:09, 24.49s/it][13:16:01] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  80%|███████▉  | 75/94 [39:38<08:09, 25.76s/it][13:16:14] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  81%|████████  | 76/94 [39:52<06:38, 22.14s/it][13:16:43] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  82%|████████▏ | 77/94 [40:20<06:47, 23.99s/it][13:17:07] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  83%|████████▎ | 78/94 [40:45<06:24, 24.02s/it][13:17:37] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  84%|████████▍ | 79/94 [41:15<06:29, 25.96s/it][13:18:23] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  85%|████████▌ | 80/94 [42:00<07:24, 31.77s/it][13:19:11] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  86%|████████▌ | 81/94 [42:49<07:58, 36.79s/it][13:19:34] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  87%|████████▋ | 82/94 [43:11<06:30, 32.55s/it][13:20:50] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  88%|████████▊ | 83/94 [44:27<08:21, 45.56s/it][13:21:31] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  89%|████████▉ | 84/94 [45:09<07:23, 44.39s/it][13:22:16] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  90%|█████████ | 85/94 [45:53<06:38, 44.32s/it][13:22:54] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  91%|█████████▏| 86/94 [46:31<05:39, 42.46s/it][13:23:41] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  93%|█████████▎| 87/94 [47:18<05:07, 43.86s/it][13:24:06] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  94%|█████████▎| 88/94 [47:43<03:49, 38.20s/it][13:24:27] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  95%|█████████▍| 89/94 [48:05<02:45, 33.10s/it][13:24:39] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  96%|█████████▌| 90/94 [48:17<01:47, 26.86s/it][13:24:54] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  97%|█████████▋| 91/94 [48:32<01:09, 23.28s/it][13:25:27] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  98%|█████████▊| 92/94 [49:05<00:52, 26.25s/it][13:25:41] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]:  99%|█████████▉| 93/94 [49:18<00:22, 22.41s/it][13:26:00] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+docking[gnina-gpu]: 100%|██████████| 94/94 [49:38<00:00, 21.46s/it]docking[gnina-gpu]: 100%|██████████| 94/94 [49:38<00:00, 31.68s/it]
+[M6] 5V9U: n=94 rho=+0.3297
+[M6] shard 5V9U written

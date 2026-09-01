@@ -1,0 +1,10 @@
+{
+  "n_test": 273,
+  "ensemble_rmse_z": 0.8264223337173462,
+  "ensemble_spearman": 0.5327187303894045,
+  "mean_uncertainty_z": 0.23336094617843628,
+  "members": 4,
+  "epochs": 120,
+  "label_mean": 6.432895148669797,
+  "label_std": 1.0419789195526208
+}

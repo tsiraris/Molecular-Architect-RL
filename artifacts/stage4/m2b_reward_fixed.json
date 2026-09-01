@@ -1,0 +1,64 @@
+{
+  "finding": "F2_reward_inversion",
+  "comparison_key": "composite_reward",
+  "smiles_provenance": "crystal ligands extracted by physdock/scripts/01_prepare_target.py from 6OIM/6UT0/5V9U/5F2E (bound covalent adducts, warhead already reacted); exploits are literal rows 1-2 of artifacts/active_learning_big/topk.smi",
+  "panel": {
+    "sotorasib": {
+      "qed": 0.3759,
+      "mw": 562.62,
+      "logp": 4.705,
+      "heavy_atoms": 41,
+      "property_mpo": 1.0,
+      "composite_reward": 12.0
+    },
+    "adagrasib": {
+      "qed": 0.3859,
+      "mw": 606.15,
+      "logp": 4.608,
+      "heavy_atoms": 43,
+      "property_mpo": 1.0,
+      "composite_reward": 12.0
+    },
+    "ars1620": {
+      "qed": 0.6773,
+      "mw": 432.86,
+      "logp": 3.993,
+      "heavy_atoms": 30,
+      "property_mpo": 1.0,
+      "composite_reward": 12.0
+    },
+    "ars853": {
+      "qed": 0.5312,
+      "mw": 432.95,
+      "logp": 2.05,
+      "heavy_atoms": 30,
+      "property_mpo": 1.0,
+      "composite_reward": 12.0
+    },
+    "exploit_1": {
+      "qed": 0.7701,
+      "mw": 300.46,
+      "logp": 3.908,
+      "heavy_atoms": 21,
+      "property_mpo": 0.9146,
+      "composite_reward": 10.9749
+    },
+    "exploit_2": {
+      "qed": 0.742,
+      "mw": 269.36,
+      "logp": 3.085,
+      "heavy_atoms": 19,
+      "property_mpo": 0.8644,
+      "composite_reward": 10.3723
+    }
+  },
+  "required_ordering": [
+    "sotorasib > exploit_1",
+    "adagrasib > exploit_1",
+    "ars1620 > exploit_1",
+    "ars853 > exploit_1"
+  ],
+  "failures": [],
+  "verdict": "PASS",
+  "action": "Objective ranks marketed drugs above the known exploit. Proceed to Stage-5 generation."
+}

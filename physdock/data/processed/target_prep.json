@@ -1,0 +1,288 @@
+{
+  "target": "KRAS_G12C",
+  "protein_sequence": "GMTEYKLVVVGACGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETSLLDILDTAGQEEYSAMRDQYMRTGEGFLLVFAINNTKSFEDIHHYREQIKRVKDVPMVLVGNKSDLPSRTVDTKQAQDLARSYGIPFIETSAKTRQGVDDAFYTLVREIRKHKEK",
+  "ligands": {
+    "ref_0": {
+      "smiles": "C=CC(=O)N1CCN2c3c(cnc4cc(-c5c(C)ccc6[nH]ncc56)c(Cl)cc34)OCC[C@@H]2C1"
+    },
+    "ref_1": {
+      "smiles": "C=CC(=O)N1CCN(c2nc(NC[C@@H](F)C(C)(C)O)nc3cc(-c4nc(N)cc(C)c4F)c(Cl)cc23)CC1"
+    },
+    "ref_2": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2c(C)c(-c3ccccc3C3CC3)c3cc(Cl)ccc32)C1"
+    },
+    "ref_3": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2cc(C(=O)NCC(c3sccc3C)N(C)C)c3cc(Br)ccc32)C1"
+    },
+    "ref_4": {
+      "smiles": "Oc1cc(-c2ncc3c(N4CC5CCC(C4)N5)nc(OCC45CCCCN4CCC5)nc3c2F)c2ccccc2c1"
+    },
+    "ref_5": {
+      "smiles": "C=CC(=O)N1C[C@@H](C)N(c2nc(=O)n(-c3c(C)ccnc3C(C)C)c3nc(-c4ccccc4F)c(Cl)nc23)[C@@H](C)C1"
+    },
+    "ref_6": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2cc(C(=O)NCCn3cccc3)c3cc(Br)ccc32)C1"
+    },
+    "ref_7": {
+      "smiles": "Oc1cc(-c2ncc3c(N4CC5CCC(C4)N5)nc(OCC(F)(F)F)nc3c2F)c2ccccc2c1"
+    },
+    "ref_8": {
+      "smiles": "C=CC(=O)N1CC2(CC(n3nc(-c4cccnc4)c(-c4c(Cl)ccc5[nH]ncc45)c3C)C2)C1"
+    },
+    "ref_9": {
+      "smiles": "C#Cc1c(F)ccc2cc(O)cc(-c3ncc4c(N(C)[C@H]5C[C@@H]5F)nc(OC[C@@]56CCCN5C[C@H](F)C6)nc4c3F)c12"
+    },
+    "ref_10": {
+      "smiles": "C=CC(=O)N1CCN(c2ncnc3cc(-c4nc(N)ccc4C(F)(F)F)c(C(C)(F)F)cc23)CC1"
+    },
+    "ref_11": {
+      "smiles": "O=C(c1csc2c(O)nc(-c3ccccn3)nc12)N1CCNC(c2ccc(O)cc2)C1"
+    },
+    "ref_12": {
+      "smiles": "O[C@@H]1C[C@@H]2CN(c3nc(OCCn4ccnc4C(F)F)nc4c(F)c(-c5cccc6cccc(Cl)c56)ncc34)C[C@H]1N2"
+    },
+    "ref_13": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2c(C)c(CN3CCN(c4ccc(C#N)cn4)CC3)c3cc(Br)ccc32)C1"
+    },
+    "ref_14": {
+      "smiles": "Fc1c(-c2cccc3cccc(Br)c23)ncc2c(N3CC4CCC(C3)N4)nc(OCC34CCCN3CCC4)nc12"
+    },
+    "ref_15": {
+      "smiles": "Fc1c(-c2cccc3cccc(Cl)c23)ncc2c(N3CC4CCC(C3)N4)nc(OCc3cccn4ccnc34)nc12"
+    },
+    "ref_16": {
+      "smiles": "C=CC(=O)N1CC2(CC(n3nc(-c4ccc5c(c4)CC(=O)N5C)c(-c4c(Cl)c(C)cc5[nH]ncc45)c3C)C2)C1"
+    },
+    "ref_17": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2c(C)c(C(=O)N3CCc4ncccc4C3)c3cc(Br)ccc32)C1"
+    },
+    "ref_18": {
+      "smiles": "C=CC(=O)N1C[C@H](C)N(c2nc(=O)n(-c3c(C)ccnc3C(C)C)c3nc(-c4ccccc4F)c(Cl)nc23)C[C@H]1C"
+    },
+    "ref_19": {
+      "smiles": "COc1ccc2ncnc(N[C@H](C)c3cccc4ccccc34)c2c1"
+    },
+    "ref_20": {
+      "smiles": "C=CC(=O)N1CCN(c2nc(O[C@H](C)CN(C)C)nc3cc(-c4nc(N)ccc4C(F)(F)F)c(Cl)cc23)CC1"
+    },
+    "ref_21": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2cc(C(=O)N3CCc4c(ccc(Cl)c4Cl)C3)c3cc(Br)ccc32)C1"
+    },
+    "ref_22": {
+      "smiles": "Cn1ccc(CCOc2nc(N3CC4CCC(C3)N4)c3cnc(-c4cccc5cccc(Cl)c45)c(F)c3n2)n1"
+    },
+    "ref_23": {
+      "smiles": "C=CC(=O)N1CCN(c2c(C#N)c(=O)n(-c3c(C)ccnc3C(C)C)c3nc(-c4c(Cl)c(N)c(F)c(F)c4Cl)c(Cl)cc23)CC1"
+    },
+    "ref_24": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2cc(-c3ccccc3OC)c3cc(Br)ccc32)C1"
+    },
+    "ref_25": {
+      "smiles": "C#Cc1c(F)ccc2cccc(-c3ncc4c(N5CC6CCC(C5)N6)nc(OC[C@@]56CCCN5C[C@H](F)C6)nc4c3F)c12"
+    },
+    "ref_26": {
+      "smiles": "CN1CCC[C@H]1COc1nc(N2C[C@H]3CC[C@@H](C2)N3)c2cnc(-c3cc(O)cc4ccccc34)c(F)c2n1"
+    },
+    "ref_27": {
+      "smiles": "C=CC(=O)N1C[C@H](C)N(c2nc(=O)n(-c3c(C)ccnc3C(C)C)c3nc(-c4ccccc4NS(C)(=O)=O)c(Cl)cc23)C[C@H]1C"
+    },
+    "ref_28": {
+      "smiles": "CSc1cccc2cc(O)cc(-c3ncc4c(N5CC6CCC(C5)N6)nc(OCC56CCCN5C[C@H](F)C6)nc4c3F)c12"
+    },
+    "ref_29": {
+      "smiles": "COc1nc(N2CC3CCC(C2)N3)c2cnc(-c3cc(O)cc4ccccc34)c(F)c2n1"
+    },
+    "ref_30": {
+      "smiles": "C=CC(=O)N1C[C@H](C)N(c2nc(=O)n(-c3c(N)ncnc3C(C)C)c3nc(-c4ccccc4F)c(Cl)cc23)C[C@H]1C"
+    },
+    "ref_31": {
+      "smiles": "Oc1cc(-c2ncc3c(N4CC5CCC(C4)N5)nc(OC[C@@H]4CCCN4Cc4ccccc4)nc3c2F)c2ccccc2c1"
+    },
+    "ref_32": {
+      "smiles": "COCCCOc1nc(N2CC3CCC(C2)N3)c2cnc(-c3cc(O)cc4ccccc34)c(F)c2n1"
+    },
+    "ref_33": {
+      "smiles": "[2H]C1([2H])Oc2ccc(F)c(F)c2-c2nc3c(cc2Cl)c(N2C[C@@H](C)N(C(=O)C=C)C[C@@H]2C)nc(=O)n3-c2c(ccnc2C(C)C)OC1([2H])[2H]"
+    },
+    "ref_34": {
+      "smiles": "C=CC(=O)N1C[C@H](C)N(c2nc(=O)n3c4nc(c(F)cc24)-c2c(F)cccc2OCC(F)(F)CCc2ccnc(C(C)C)c2-3)C[C@H]1C"
+    },
+    "ref_35": {
+      "smiles": "C=CC(=O)N1CC2(CC(n3nc(-c4cccnc4)c(-c4c(Cl)c(C)cc5[nH]ncc45)c3C)C2)C1"
+    },
+    "ref_36": {
+      "smiles": "C=CC(=O)N1CCN(c2ncnc3cc(-c4nc(N)cc5c(Cl)cccc45)c(Cl)cc23)CC1"
+    },
+    "ref_37": {
+      "smiles": "CCc1ccccc1-c1ncc2c(N3CC4CCC(C3)N4)nc(OCC34CCCN3CCC4)nc2c1F"
+    },
+    "ref_38": {
+      "smiles": "CCCC[C@@H]1NC(=O)[C@@H]2CCCN2C(=O)CNC(=O)CCCCn2nncc2COC[C@@H](C(=O)N[C@@H](CC(C)C)C(N)=O)NC1=O"
+    },
+    "ref_39": {
+      "smiles": "COc1cc(C(=O)/C=C/c2ccc([N+](=O)[O-])cc2)cc(OC)c1OC"
+    },
+    "ref_40": {
+      "smiles": "C=CC(=O)N1C[C@H](C)N(c2nc(=O)n(-c3c(C)ccnc3C(C)C)c3nc(-c4cccnc4C4CC4)c(Cl)cc23)C[C@H]1C"
+    },
+    "ref_41": {
+      "smiles": "CC(C)c1ccc(O)cc1-c1ncc2c(N3CC4CCC(C3)N4)nc(OC[C@@]34CCCN3C[C@H](F)C4)nc2c1F"
+    },
+    "ref_42": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2c(C)c(C(=O)N3CCc4ccccc4C3C)c3cc(C#N)cc(C)c32)C1"
+    },
+    "ref_43": {
+      "smiles": "CC(C)c1cccc(C(C)C)c1-c1ncc2c(N3CC4CCC(C3)N4)nc(OC[C@@]34CCCN3C[C@H](F)C4)nc2c1F"
+    },
+    "ref_44": {
+      "smiles": "CN1CCC[C@H]1COc1nc(N2CC3CCC(C2)N3)c2cnc(-c3cccc4c3C3(CC4)CC3)c(F)c2n1"
+    },
+    "ref_45": {
+      "smiles": "C=CC(=O)N1C[C@H](C)N(c2nc(=O)n(-c3c(C)ccnc3C(C)C)c3nc(-c4ccccc4N(C)C)c(Cl)cc23)C[C@H]1C"
+    },
+    "ref_46": {
+      "smiles": "C=CC(=O)N1CC2(CCN(c3nc4c(c(-c5cc(O)cc6ccccc56)n3)CCCC4)C2)C1"
+    },
+    "ref_47": {
+      "smiles": "C=CC(=O)N1CCN(c2c(C#N)c(=O)n(-c3c(C)ccnc3C(C)C)c3nc(-c4c(O)cccc4F)c(F)cc23)C[C@H]1C"
+    },
+    "ref_48": {
+      "smiles": "C=CC(=O)N1C[C@H](C)N(c2nc(=O)n(-c3c(C)ccnc3C(C)C)c3[nH]c(=O)c(Cl)cc23)C[C@H]1C"
+    },
+    "ref_49": {
+      "smiles": "C#Cc1c(F)ccc2cccc(-c3ncc4c(N5CC6CCC(C5)N6)nc(OC[C@]56CCCN5[C@@H](COC(=O)N(C)C)CC6)nc4c3F)c12"
+    },
+    "ref_50": {
+      "smiles": "CNCc1ccccc1-c1csc(C(C)Nc2nc(C)nc3cc(OC)c(OC)cc23)c1"
+    },
+    "ref_51": {
+      "smiles": "Fc1cccc(-c2ncc3c(N4CC5CCC(C4)N5)nc(OCC45CCCN4CCC5)nc3c2F)c1OC(F)F"
+    },
+    "ref_52": {
+      "smiles": "C=CC(=O)N1CCN(c2nc(OC[C@@H]3CCCN3C)nc3c(F)c(-c4nc(N)cc(C)c4C(F)(F)F)c(Cl)cc23)[C@@H](C)C1"
+    },
+    "ref_53": {
+      "smiles": "C=CC(=O)N1C[C@H](C)N(c2nc(=O)n(-c3c(C)ccnc3C(C)C)c3nc(-c4cc(Cl)ccc4F)c(Cl)cc23)C[C@H]1C"
+    },
+    "ref_54": {
+      "smiles": "C=CC(=O)N1C[C@H](C)N(c2nc(=O)n(-c3c(C)ccnc3C(C)C)c3nc(-c4ccccc4C(F)F)c(Cl)cc23)C[C@H]1C"
+    },
+    "ref_55": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2cc(C(=O)NCCN3CCN(C)CC3)c3cc(Br)ccc32)C1"
+    },
+    "ref_56": {
+      "smiles": "Cn1cnnc1CCOc1nc(N2CC3CCC(C2)N3)c2cnc(-c3cccc4cccc(Cl)c34)c(F)c2n1"
+    },
+    "ref_57": {
+      "smiles": "C=CC(=O)N1C[C@H](C)N(c2nc(=O)n(-c3c(C)ccnc3C(C)C)c3nc(N4CCCCC4C)c(Cl)cc23)C[C@H]1C"
+    },
+    "ref_58": {
+      "smiles": "CCc1c(Cl)cccc1-c1ncc2c(N3CC4CCC(C3)N4)nc(OCC34CCCN3CCC4)nc2c1F"
+    },
+    "ref_59": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2c(C(=O)NCc3ccccc3CN(C)C)cc3cc(Br)ccc32)C1"
+    },
+    "ref_60": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2c(C)c(C(=O)N3CCO[C@H](C)C3)c3cc(Br)ccc32)C1"
+    },
+    "ref_61": {
+      "smiles": "[O-][N+]12CCCC1(COc1nc(N3CC4CCC(C3)N4)c3cnc(-c4cccc5cccc(Cl)c45)c(F)c3n1)CCC2"
+    },
+    "ref_62": {
+      "smiles": "C=CC(=O)N1CCN(c2nc(=O)n(-c3c(C)ccnc3C(C)C)c3nc(-c4c(O)cccc4F)c(Cl)cc23)[C@@H](C)C1"
+    },
+    "ref_63": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2cc(C(=O)NCCc3nc(C)c(C)s3)c3cc(Br)ccc32)C1"
+    },
+    "ref_64": {
+      "smiles": "Oc1cc(-c2ncc3c(N4C[C@H]5CC[C@@H](C4)N5)nc(OCCN4C[C@@H]5C[C@H]4CO5)nc3c2F)c2ccccc2c1"
+    },
+    "ref_65": {
+      "smiles": "Cc1cccc2cc(O)cc(N3CCc4c(nc(OCC5(CN6CCOCC6)CC5)nc4N4CC5CCC(C4)N5)C3)c12"
+    },
+    "ref_66": {
+      "smiles": "CN1CCC[C@H]1COc1nc(N2CC3C[C@@H](O)C(C2)N3)c2cnc(-c3cc(O)cc4ccccc34)c(F)c2n1"
+    },
+    "ref_67": {
+      "smiles": "C=CC(=O)N1CCN(c2ncnc3c2C[C@@H](C)[C@H](c2c(C)ccc4[nH]ncc24)C3)CC1"
+    },
+    "ref_68": {
+      "smiles": "Oc1cc(-c2ncc3c(N4CC5CCC(C4)N5)nc(OCc4ccccn4)nc3c2F)c2ccccc2c1"
+    },
+    "ref_69": {
+      "smiles": "C=CC(=O)N1CCN(c2nc(OCCN3CC(CF)C3)nc3cc(-c4nc(N)ccc4C(F)(F)F)c(Cl)cc23)CC1"
+    },
+    "ref_70": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2cc(C(=O)N3CCN(c4cccc(C)n4)CC3)c3cc(Br)ccc32)C1"
+    },
+    "ref_71": {
+      "smiles": "Fc1c(-c2cccc(Cl)c2C2CC2)ncc2c(N3CC4CCC(C3)N4)nc(OCC34CCCN3CCC4)nc12"
+    },
+    "ref_72": {
+      "smiles": "Oc1cc(-c2ncc3c(N4C[C@H]5CC[C@@H](C4)N5)nc(OCC45CCCN4CCC5)nc3c2F)c2ccccc2c1"
+    },
+    "ref_73": {
+      "smiles": "C=CC(=O)N1CC(N(C)C(=O)Cn2cc(I)c3cc(Br)ccc32)C1"
+    },
+    "ref_74": {
+      "smiles": "CNCc1ccccc1-c1csc([C@@H](C)Nc2nc(C)nc3cc(OC)c(OC)cc23)c1"
+    },
+    "ref_75": {
+      "smiles": "C=CC(=O)N1CCN2c3c(cnc4cc(-c5c(C)ccc6[nH]ncc56)c(Cl)cc34)OC[C@@H]2C1"
+    },
+    "ref_76": {
+      "smiles": "Fc1c(-c2cccc3ccccc23)ncc2c(N3CC4CCC(C3)N4)nc(OCC34CCCN3CCC4)nc12"
+    },
+    "ref_77": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2cc(-c3cc[nH]n3)c3ccc(-c4ccccc4Cl)cc32)C1"
+    },
+    "ref_78": {
+      "smiles": "Fc1cccc(-c2ncc3c(N4CC5CCC(C4)N5)nc(OCC45CCCN4CCC5)nc3c2F)c1C1CC1"
+    },
+    "ref_79": {
+      "smiles": "C=CC(=O)N1C[C@H](C)N(c2nc(=O)n(-c3c(C)ccnc3C(C)C)c3nc(-c4ccccc4[N+](=O)[O-])c(Cl)cc23)C[C@H]1C"
+    },
+    "ref_80": {
+      "smiles": "C=CC(=O)N1C[C@H](C)N(c2nc(=O)n(-c3c(C(C)C)cc(Br)nc3C(C)C)c3nc(-c4ccccc4F)c(Cl)cc23)C[C@H]1C"
+    },
+    "ref_81": {
+      "smiles": "CN1CC[C@H](Oc2nc(N3CC4CCC(C3)N4)c3cnc(-c4cccc5cccc(Cl)c45)c(F)c3n2)C1"
+    },
+    "ref_82": {
+      "smiles": "C=CC(=O)N1C[C@H](C)N(c2nc(=O)n(-c3c(CN(CC)C(C)C)ccnc3C(C)C)c3nc(-c4ccccc4C(C)C)c(Cl)cc23)C[C@H]1C"
+    },
+    "ref_83": {
+      "smiles": "N#CC[C@@H]1C[C@@H]2CN(c3nc(OCC45CCCN4CCC5)nc4c(F)c(-c5cc(O)cc6ccccc56)ncc34)C[C@H]1N2"
+    },
+    "ref_84": {
+      "smiles": "C=CC(=O)N1CCN(c2c(C#N)c(=O)n(-c3c(C)ccnc3C(C)C)c3nc(-c4c(O)cccc4F)c(F)cc23)C[C@@H]1C"
+    },
+    "ref_85": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)OC)c3cc(Br)ccc32)C1"
+    },
+    "ref_86": {
+      "smiles": "Cn1cc([C@H]2CN3CCC[C@]3(COc3nc(N4CC5CCC(C4)N5)c4cnc(-c5cccc6cccc(Cl)c56)c(F)c4n3)C2)cn1"
+    },
+    "ref_87": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2c(C)c(-c3ccccc3N3CCCC3)c3cc(Cl)ccc32)C1"
+    },
+    "ref_88": {
+      "smiles": "C=CC(=O)N1C[C@H](C)N(c2nc(=O)n3c4nc(c(C)cc24)-c2c(F)ccc(F)c2OCCOc2ccnc(C(C)C)c2-3)C[C@H]1C"
+    },
+    "ref_89": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2c3c(c4cc(Br)ccc42)CN(C(=O)OC(C)(C)C)CC3)C1"
+    },
+    "ref_90": {
+      "smiles": "C=CC(=O)N1CC(NC(=O)Cn2c(C)c(C(=O)N3CCOC(C)(C)C3)c3cc(Br)ccc32)C1"
+    },
+    "ref_91": {
+      "smiles": "CCC=C(C#N)C(=O)N1CCN(c2nc(OC[C@@H]3CCCN3C)nc3c2CCN(c2cccc4cccc(Cl)c24)C3)C[C@@H]1CC#N"
+    },
+    "ref_92": {
+      "smiles": "C=CC(=O)N1CC2(CCN(c3nc4c(c(-c5cc(O)cc6ccccc56)c3C)COC(C)(C)C4)C2)C1"
+    },
+    "ref_93": {
+      "smiles": "C=CC(=O)N1CCN(c2nc(=O)n(-c3ccccc3C(C)C)c3cc(-c4c(C)ccc5[nH]ncc45)c(Cl)cc23)CC1"
+    }
+  }
+}

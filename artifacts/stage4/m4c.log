@@ -1,0 +1,16 @@
+[M4] stratified reference set: n=94 pChEMBL -1.91..2.79
+[M4] arm 'wildtype': 94 inputs -> ../artifacts/stage4/m4c/wildtype/outputs
+  [boltz] boltz predict ../artifacts/stage4/m4c/wildtype/inputs --out_dir ../artifacts/stage4/m4c/wildtype/outputs --diffusion_samples 1 --output_format pdb --num_workers 4 --no_kernels
+[M4] arm 'wildtype': n=94  rho=-0.7061
+[M4] arm 'shuffled': 94 inputs -> ../artifacts/stage4/m4c/shuffled/outputs
+  [boltz] boltz predict ../artifacts/stage4/m4c/shuffled/inputs --out_dir ../artifacts/stage4/m4c/shuffled/outputs --diffusion_samples 1 --output_format pdb --num_workers 4 --no_kernels
+[M4] arm 'shuffled': n=94  rho=-0.3512
+==============================================================================
+STAGE-4 M4 — BOLTZ-2 RECEPTOR-DEPENDENCE ABLATION (limitation L2)
+==============================================================================
+  arm wildtype  : n=94  rho=-0.7061
+  arm shuffled  : n=94  rho=-0.3512
+  delta |rho| (wt - shuffled) : 0.3549   (pass >= 0.3, weak >= 0.1)
+  VERDICT                     : PASS
+  -> Boltz-2 is genuinely receptor-dependent on this target. The Stage-3 rho = -0.722 is defensible subject to M3. Proceed with Boltz-2 as the Stage-5 primary oracle, with L2 downgraded from blocking to disclosed.
+  artifact                    : ../artifacts/stage4/m4c_l2_n94.json

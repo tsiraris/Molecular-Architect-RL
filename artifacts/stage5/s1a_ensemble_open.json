@@ -1,0 +1,476 @@
+{
+  "question": "Does the Boltz-2 apo ensemble contain the cryptic-open switch-II state?",
+  "n_members": 50,
+  "numbering_offset_model_minus_reference": 0,
+  "superposition_core": "all residues excluding switch I (30, 40) and switch II (59, 76)",
+  "switch_II_to_holo_6OIM": {
+    "best": 4.028608318287032,
+    "median": 5.062405815416328,
+    "worst": 6.406226690434767
+  },
+  "switch_II_to_apo_4OBE": {
+    "best": 4.3629909208881354,
+    "median": 5.089230219235194
+  },
+  "n_members_closer_to_open": 17,
+  "convergence_curve_best_vs_n": [
+    4.915893765103078,
+    4.915893765103078,
+    4.650384729088685,
+    4.650384729088685,
+    4.650384729088685,
+    4.650384729088685,
+    4.650384729088685,
+    4.650384729088685,
+    4.650384729088685,
+    4.650384729088685,
+    4.650384729088685,
+    4.650384729088685,
+    4.565730811585223,
+    4.565730811585223,
+    4.565730811585223,
+    4.565730811585223,
+    4.565730811585223,
+    4.565730811585223,
+    4.565730811585223,
+    4.565730811585223,
+    4.565730811585223,
+    4.4839362311352,
+    4.4839362311352,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032,
+    4.028608318287032
+  ],
+  "thresholds": {
+    "pass": 2.0,
+    "partial": 3.5
+  },
+  "verdict": "FAIL",
+  "action": "The prior is closed-state dominated. Guidance alone will not fix this; an MD-trained ensemble generator (AlphaFlow / BioEmu / CG-MLFF) is required.",
+  "per_member": [
+    {
+      "model": "apo_sweep_model_0.pdb",
+      "core_rmsd": 4.800977279941223,
+      "sw2_to_holo": 4.915893765103078,
+      "sw2_to_apo": 4.370051220701657,
+      "pocket_to_holo": 3.698199264679472,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_1.pdb",
+      "core_rmsd": 4.820666366650401,
+      "sw2_to_holo": 5.011659717209868,
+      "sw2_to_apo": 5.3236325574560555,
+      "pocket_to_holo": 3.7067004851283194,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_10.pdb",
+      "core_rmsd": 4.814083239652455,
+      "sw2_to_holo": 4.650384729088685,
+      "sw2_to_apo": 4.8787647746581015,
+      "pocket_to_holo": 3.674546468498951,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_11.pdb",
+      "core_rmsd": 4.807995535640656,
+      "sw2_to_holo": 5.492654570956365,
+      "sw2_to_apo": 5.849514779170687,
+      "pocket_to_holo": 3.610698467522368,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_12.pdb",
+      "core_rmsd": 4.809555530162694,
+      "sw2_to_holo": 4.9418560160269065,
+      "sw2_to_apo": 5.31024557311529,
+      "pocket_to_holo": 3.5994262628904057,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_13.pdb",
+      "core_rmsd": 4.784976056342914,
+      "sw2_to_holo": 4.938542844150618,
+      "sw2_to_apo": 4.883827645901628,
+      "pocket_to_holo": 3.714835072946845,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_14.pdb",
+      "core_rmsd": 4.816578462363682,
+      "sw2_to_holo": 5.410811033612483,
+      "sw2_to_apo": 5.222534020369745,
+      "pocket_to_holo": 3.9415339089117682,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_15.pdb",
+      "core_rmsd": 4.8204435998468025,
+      "sw2_to_holo": 5.278634040975956,
+      "sw2_to_apo": 5.049535298062583,
+      "pocket_to_holo": 3.9208194264137575,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_16.pdb",
+      "core_rmsd": 4.811187181468916,
+      "sw2_to_holo": 5.089998193619196,
+      "sw2_to_apo": 5.0737932344534915,
+      "pocket_to_holo": 3.6469443136345188,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_17.pdb",
+      "core_rmsd": 4.797764539075325,
+      "sw2_to_holo": 4.971186245045383,
+      "sw2_to_apo": 4.937668995911604,
+      "pocket_to_holo": 3.862357508553677,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_18.pdb",
+      "core_rmsd": 4.833482304137447,
+      "sw2_to_holo": 5.56127191687517,
+      "sw2_to_apo": 5.244800324809438,
+      "pocket_to_holo": 4.139944279813965,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_19.pdb",
+      "core_rmsd": 4.808001369183058,
+      "sw2_to_holo": 5.08568253618966,
+      "sw2_to_apo": 4.866890497889294,
+      "pocket_to_holo": 3.74093476036932,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_2.pdb",
+      "core_rmsd": 4.8139574995505745,
+      "sw2_to_holo": 4.565730811585223,
+      "sw2_to_apo": 4.5427873728346855,
+      "pocket_to_holo": 3.68772586237266,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_20.pdb",
+      "core_rmsd": 4.800387580610421,
+      "sw2_to_holo": 5.218609455316256,
+      "sw2_to_apo": 5.1780422857905775,
+      "pocket_to_holo": 3.7185297482840034,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_21.pdb",
+      "core_rmsd": 4.815695035819648,
+      "sw2_to_holo": 4.9613126023317635,
+      "sw2_to_apo": 5.021665242788178,
+      "pocket_to_holo": 3.6762248881368107,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_22.pdb",
+      "core_rmsd": 4.8234949999407695,
+      "sw2_to_holo": 5.389101055204941,
+      "sw2_to_apo": 5.120140241985019,
+      "pocket_to_holo": 3.7760829569311203,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_23.pdb",
+      "core_rmsd": 4.802377246922856,
+      "sw2_to_holo": 5.7798560190543835,
+      "sw2_to_apo": 5.674662295889258,
+      "pocket_to_holo": 3.81525245313368,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_24.pdb",
+      "core_rmsd": 4.793780300942723,
+      "sw2_to_holo": 4.601827785100617,
+      "sw2_to_apo": 4.544035817812526,
+      "pocket_to_holo": 3.6437956791577055,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_25.pdb",
+      "core_rmsd": 4.810716225393633,
+      "sw2_to_holo": 5.5343068350137,
+      "sw2_to_apo": 5.46823719327692,
+      "pocket_to_holo": 3.706622140339242,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_26.pdb",
+      "core_rmsd": 4.835520457305113,
+      "sw2_to_holo": 5.229660182261027,
+      "sw2_to_apo": 5.10558250919153,
+      "pocket_to_holo": 3.8690262254144585,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_27.pdb",
+      "core_rmsd": 4.795996057142864,
+      "sw2_to_holo": 4.700218455019696,
+      "sw2_to_apo": 5.089099180250011,
+      "pocket_to_holo": 3.597260967939338,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_28.pdb",
+      "core_rmsd": 4.8160944399858305,
+      "sw2_to_holo": 4.4839362311352,
+      "sw2_to_apo": 4.789538010715566,
+      "pocket_to_holo": 3.4814588792626053,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_29.pdb",
+      "core_rmsd": 4.788497503395432,
+      "sw2_to_holo": 5.732228976862828,
+      "sw2_to_apo": 5.94058713155018,
+      "pocket_to_holo": 3.5657205200911357,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_3.pdb",
+      "core_rmsd": 4.808750455911103,
+      "sw2_to_holo": 4.028608318287032,
+      "sw2_to_apo": 4.648238526360464,
+      "pocket_to_holo": 3.408506488105215,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_30.pdb",
+      "core_rmsd": 4.80567609669927,
+      "sw2_to_holo": 6.406226690434767,
+      "sw2_to_apo": 6.231492047689924,
+      "pocket_to_holo": 3.996714708772823,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_31.pdb",
+      "core_rmsd": 4.805828554630289,
+      "sw2_to_holo": 4.655989992342719,
+      "sw2_to_apo": 4.598382738410652,
+      "pocket_to_holo": 3.7219957765810308,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_32.pdb",
+      "core_rmsd": 4.796973965471628,
+      "sw2_to_holo": 4.557017809850626,
+      "sw2_to_apo": 4.599353954499649,
+      "pocket_to_holo": 3.6357329882179568,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_33.pdb",
+      "core_rmsd": 4.775887060283772,
+      "sw2_to_holo": 4.712187356801624,
+      "sw2_to_apo": 4.624067372942647,
+      "pocket_to_holo": 3.693236379503862,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_34.pdb",
+      "core_rmsd": 4.816022666177995,
+      "sw2_to_holo": 4.986426565661029,
+      "sw2_to_apo": 4.982117820444103,
+      "pocket_to_holo": 3.7469112071859416,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_35.pdb",
+      "core_rmsd": 4.805762810554014,
+      "sw2_to_holo": 5.379168611866137,
+      "sw2_to_apo": 5.270534040165211,
+      "pocket_to_holo": 3.642237362774772,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_36.pdb",
+      "core_rmsd": 4.805857031375763,
+      "sw2_to_holo": 5.987051875659928,
+      "sw2_to_apo": 5.770070512143472,
+      "pocket_to_holo": 3.907775436412614,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_37.pdb",
+      "core_rmsd": 4.8165274479861,
+      "sw2_to_holo": 5.134304986977558,
+      "sw2_to_apo": 5.129765022489545,
+      "pocket_to_holo": 3.7650089152605517,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_38.pdb",
+      "core_rmsd": 4.810034080807997,
+      "sw2_to_holo": 5.269683092234471,
+      "sw2_to_apo": 5.198836315866204,
+      "pocket_to_holo": 3.6729289797939058,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_39.pdb",
+      "core_rmsd": 4.811504919630333,
+      "sw2_to_holo": 4.3464233699003865,
+      "sw2_to_apo": 4.456087213847884,
+      "pocket_to_holo": 3.6675810974544247,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_4.pdb",
+      "core_rmsd": 4.818949759899966,
+      "sw2_to_holo": 5.090419380833955,
+      "sw2_to_apo": 4.871774440644065,
+      "pocket_to_holo": 3.949618102202355,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_40.pdb",
+      "core_rmsd": 4.82087477849555,
+      "sw2_to_holo": 5.653565394595059,
+      "sw2_to_apo": 5.662410989620467,
+      "pocket_to_holo": 3.6977829513697644,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_41.pdb",
+      "core_rmsd": 4.801503347390892,
+      "sw2_to_holo": 5.928356058988724,
+      "sw2_to_apo": 5.700602290793671,
+      "pocket_to_holo": 3.9941608576262477,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_42.pdb",
+      "core_rmsd": 4.832967169411414,
+      "sw2_to_holo": 5.681522231106043,
+      "sw2_to_apo": 5.421411138235402,
+      "pocket_to_holo": 3.9304236044990373,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_43.pdb",
+      "core_rmsd": 4.817704144883616,
+      "sw2_to_holo": 5.639205726992914,
+      "sw2_to_apo": 5.6251738378600775,
+      "pocket_to_holo": 3.7136961051215387,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_44.pdb",
+      "core_rmsd": 4.821559774774755,
+      "sw2_to_holo": 4.887528683031896,
+      "sw2_to_apo": 4.823740871790428,
+      "pocket_to_holo": 3.631598310730457,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_45.pdb",
+      "core_rmsd": 4.809671260366643,
+      "sw2_to_holo": 4.9686442755471125,
+      "sw2_to_apo": 5.036439201859688,
+      "pocket_to_holo": 3.573468956213326,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_46.pdb",
+      "core_rmsd": 4.796961260526571,
+      "sw2_to_holo": 5.4373386412721345,
+      "sw2_to_apo": 5.611526847547456,
+      "pocket_to_holo": 3.491519183993751,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_47.pdb",
+      "core_rmsd": 4.773825912430807,
+      "sw2_to_holo": 4.953110828088439,
+      "sw2_to_apo": 5.089361258220377,
+      "pocket_to_holo": 3.927944679751002,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_48.pdb",
+      "core_rmsd": 4.797843314349085,
+      "sw2_to_holo": 5.623321894184296,
+      "sw2_to_apo": 5.5294227902656505,
+      "pocket_to_holo": 3.6483631358471293,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_49.pdb",
+      "core_rmsd": 4.793163439416717,
+      "sw2_to_holo": 5.130464702270443,
+      "sw2_to_apo": 5.090560926482093,
+      "pocket_to_holo": 3.708525274139709,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_5.pdb",
+      "core_rmsd": 4.815551720911561,
+      "sw2_to_holo": 4.743813282926757,
+      "sw2_to_apo": 4.3629909208881354,
+      "pocket_to_holo": 3.612046643361698,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_6.pdb",
+      "core_rmsd": 4.819326972727442,
+      "sw2_to_holo": 5.039129094642996,
+      "sw2_to_apo": 4.897091366971965,
+      "pocket_to_holo": 3.7094143659602867,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_7.pdb",
+      "core_rmsd": 4.805914092163874,
+      "sw2_to_holo": 4.466330340831468,
+      "sw2_to_apo": 4.948076638146372,
+      "pocket_to_holo": 3.496796605705411,
+      "closer_to_open": true
+    },
+    {
+      "model": "apo_sweep_model_8.pdb",
+      "core_rmsd": 4.803346768675185,
+      "sw2_to_holo": 4.7752327806639085,
+      "sw2_to_apo": 4.634628923237443,
+      "pocket_to_holo": 3.7051150499734953,
+      "closer_to_open": false
+    },
+    {
+      "model": "apo_sweep_model_9.pdb",
+      "core_rmsd": 4.792595584390449,
+      "sw2_to_holo": 4.925781645617482,
+      "sw2_to_apo": 5.1195547336664164,
+      "pocket_to_holo": 3.610197671288147,
+      "closer_to_open": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[data] 2738 unique molecules -> train 1917 / val 548 / test 273
+[data] label stats (pChEMBL): mean=6.433 std=1.042
+[member 0] scaffold-test  RMSE(z)=0.831  Spearman=0.515
+[member 1] scaffold-test  RMSE(z)=0.800  Spearman=0.561
+[member 2] scaffold-test  RMSE(z)=0.809  Spearman=0.539
+[member 3] scaffold-test  RMSE(z)=0.834  Spearman=0.513
+[ensemble] scaffold-test  RMSE(z)=0.797  Spearman=0.538  mean_unc=0.174
+[plot] wrote ../artifacts/stage4/m5_v1/calibration.png
+[done] surrogate ensemble saved to ../artifacts/stage4/m5_v1
